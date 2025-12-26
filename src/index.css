@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+  
+  body {
+    @apply bg-gray-50 text-gray-900;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary-600 hover:bg-primary-700 text-white font-medium py-2 px-4 rounded-lg transition-colors duration-200;
+  }
+  
+  .btn-secondary {
+    @apply bg-gray-200 hover:bg-gray-300 text-gray-800 font-medium py-2 px-4 rounded-lg transition-colors duration-200;
+  }
+  
+  .card {
+    @apply bg-white rounded-lg shadow-sm border border-gray-200 p-6;
+  }
+  
+  /* Article content styling using Tailwind Typography */
+  .article-content {
+    @apply prose prose-lg prose-gray max-w-none;
+  }
+  
+  /* Custom overrides for article content */
+  .article-content h1 {
+    @apply text-3xl font-bold text-gray-900;
+  }
+  
+  .article-content h2 {
+    @apply text-2xl font-semibold text-gray-800;
+  }
+  
+  .article-content h3 {
+    @apply text-xl font-semibold text-gray-800;
+  }
+  
+  .article-content a {
+    @apply text-primary-600 hover:text-primary-700;
+  }
+}
